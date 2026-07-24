@@ -1,0 +1,5 @@
+17:56:09.225 [main] DEBUG testcases.C_ProductDetailsTest - validate get Product List Test Case started successfully
+17:56:09.897 [main] DEBUG testcases.D_AddProductTest - add Invalid Product Test Case Started
+17:56:10.266 [main] DEBUG testcases.D_AddProductTest - add Invalid Product Test Case Terminated Successfully
+17:56:10.284 [main] DEBUG testcases.D_AddProductTest - add Valid Product Test Case Started
+18:44:50.712 [main] DEBUG testcases.C_ProductDetailsTest - validate get Product List Test Case started successfully
